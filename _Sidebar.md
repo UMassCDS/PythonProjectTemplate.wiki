@@ -1,5 +1,10 @@
-Title
+List of Resources:
+- Resource 1
+- Resource 2
+- Resource 3
 
-Title
+Alphabetized List of Documentation:
+- A
+- B
+- C
 
-Title
